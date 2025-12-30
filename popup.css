@@ -1,0 +1,43 @@
+.middle_headline {
+  font-family: times, Times New Roman, times-roman, georgia, serif;
+  font-size: 18px;
+  line-height: 30px;
+  letter-spacing: -1px;
+  color: #444;
+}
+
+.paragraph_text {
+  font-family: times, Times New Roman, times-roman, georgia, serif;
+  font-size: 14px;
+  line-height: 20px;
+  /* text-transform: uppercase; */
+  color: #444;
+}
+
+.large_headline {
+  font-family: times, Times New Roman, times-roman, georgia, serif;
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -1px;
+  color: #444;
+  margin: 0 0 0 0;
+  padding: 0 0 0 0;
+  font-weight: 100;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 5px;
+  background: #f1f1f1;
+  width: 700px;
+  min-height: 100px;
+}
+
+.content {
+  padding: 3px;
+  /* text-align: center; */
+  background: white;
+}

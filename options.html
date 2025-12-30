@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" type="text/css" href="options.css">
+  <title>配置页面</title>
+</head>
+
+<body>
+  <div class="header">
+    <h1>自定义配置</h1>
+  </div>
+
+  <div class="row">
+    <div class="leftColumn">
+      <div class="card">
+        <div class="fav_list_title">
+          <h3 class="fav_list_title_h3">默认网址</h3>
+          <div class="fav_num">
+            共<span>1</span>条
+          </div>
+        </div>
+        <div class="my_fav_con">
+          <div>
+            <ul class="my_fav_list">
+              <li class="my_fav_list_li" id="">
+                <a class="my_fav_list_a" href="#" target="_blank">
+                  https://www.google.
+                </a>
+                <label class="my_fav_list_label">
+                  <label>
+                    <em>内置功能，无法删除</em>
+                  </label>
+                </label>
+              </li>
+            </ul>
+            <p>
+              <b>说明：</b><br>
+              1. 在Chrome新标签页面，鼠标点击地址栏之后（未输入任何字符之前），Chrome浏览器会自动从历史记录中获取Google搜索记录并将最新十条Google历史搜索关键词展示出来。
+              目前自Chrome 86版本之后上述行为不可通过设置关闭，官方也未提供任何有用的解决方案。<br>
+              2. 该扩展就是用于解决这个痛点的，首次安装该扩展会默认删除用户一个月之内的至多5000条Google搜索关键词（若你有超过一月的Google搜索记录，请手工删除），
+              安装之后，新标签页面鼠标点击地址栏就再也不会弹出Google历史搜索关键词。<br>
+              3. <b>如果插件安装之后还是不工作，请关闭Chrome历史记录同步功能后再尝试！</b>（Settings -> You and Google -> Sync and Google services ->
+              Manage what you sync -> Select "Customize sync" -> Close "History"）。<br>
+              4. 扩展1.0版本发布后不久，Chrome就更新了自己的API，包括有关History操作的API，目前来说，对扩展的正常工作没有太大影响，后续会持续跟踪。
+            </p>
+          </div>
+        </div>
+        <div class="fav_list_title">
+          <h3 class="fav_list_title_h3">自定义网址</h3>
+          <div class="fav_num">
+            共<span id="fav_num"></span>条
+          </div>
+        </div>
+        <div class="my_fav_con">
+          <div>
+            <ul id="my_fav_list" class="my_fav_list">
+            </ul>
+            <p>
+              <span id="promptMsg" class="promptMsg"></span>
+            </p>
+            <p>
+              <b>说明：</b><br>
+              由于怕破坏Chrome性能，暂定只能添加五个自定义网址，后续优化后再增加上限，多谢理解！
+            </p>
+          </div>
+        </div>
+        <div class="fav_list_title">
+          <h3 class="fav_list_title_h3">添加新网址</h3>
+        </div>
+        <div class="my_fav_con">
+          <div>
+            <input class="customeSite" id="customeSite" placeholder="https://www.google." />
+            <button type="button" id="addCustomeSite" class="button">添加</button><br />
+            <span id="errorMsg" class="error_msg">不能为空</span>
+            <br>
+            <p>
+              <b>说明：</b><br>
+              1. 输入网址前缀，例如Google搜索的前缀为“https://www.google.”，可从历史记录（Ctrl+H）中查看前缀。<br>
+              2. 请自行确认所输入URL为正确URL，由于判断URL的正则太过复杂且这里要输入的并不是完整的URL，所以只是判断了不为空和必须以“http”或“https”或“ftp”开头。<br>
+              3. 由于添加之后会删除以该URL开头的相关历史记录，所以请谨慎添加！<br>
+              4. 默认添加一个新网站后，会自动删除该网站一个月之内至多5000条匹配的历史记录，所以如果你想要删除更多，请手工删除！<br>
+              5. <b>若功能不工作，请关闭Google历史记录同步后再尝试！</b>（Settings -> You and Google -> Sync and Google services -> Manage
+              what you sync -> Select "Customize sync" -> Close "History"）。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rightColumn">
+      <div class="card">
+        <h3>关于我</h3>
+        <a target="_Blank" href="https://www.zhihu.com/people/lichi0206">知乎</a>
+        <p>大家如果有任何新想法，都可以联系我一起交流！</p>
+      </div>
+      <div class="card">
+        <h3>其他扩展推荐</h3>
+        <div class="img">
+          <a class="img-wrap" target="_Blank"
+            href="https://chrome.google.com/webstore/detail/cmas-%E8%81%9A%E5%90%88%E6%90%9C%E7%B4%A2/cekilcbhgbldeoodehddneajfhpdjkke?hl=en&authuser=0">
+            <img src="img/cmas.png"
+              alt="https://chrome.google.com/webstore/detail/cmas-%E8%81%9A%E5%90%88%E6%90%9C%E7%B4%A2/cekilcbhgbldeoodehddneajfhpdjkke?hl=en&authuser=0"
+              class="" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <h3>喜欢的话就给个好评哈！</h3>
+  </div>
+
+  <script type="text/javascript" src="options.js"></script>
+
+</body>
+
+</html>
